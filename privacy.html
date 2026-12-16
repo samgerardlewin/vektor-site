@@ -43,6 +43,7 @@
 
 <h2>Garmin</h2>
 <p>If you choose to connect Garmin in Settings, you sign in on Garmin's own page; Vektor never sees your Garmin password. Vektor then sends your planned runs to your Garmin Connect calendar (each run's name, steps, distances, durations and pace or heart-rate targets, and its date) so they appear on your Garmin watch. Vektor does not read your Garmin activities or health data. From Garmin we receive only an access token, your Garmin user id and the permissions you granted.</p>
+<p>If you also allow it on Garmin's page, Garmin sends Vektor the runs you record (start time, duration, distance, average heart rate, the distance covered through the run and lap times; never other activities, sleep or health data). They are stored in our database with your account so Vektor can add them to your training and judge them against your plan, and deleted when you disconnect Garmin or delete your account.</p>
 <p>The tokens and a record of which runs were sent are stored in our database (Supabase, London), readable only by our server functions, never by the app or other users. To disconnect, use Disconnect in Settings &rsaquo; Garmin, or remove Vektor in your Garmin Connect account settings; either way we tell Garmin, delete your tokens and the record of runs sent. Runs already on your Garmin calendar are yours and stay until you delete them there. Deleting your Vektor account disconnects Garmin and deletes this data too.</p>
 
 <h2>Who processes your data</h2>
@@ -50,7 +51,7 @@
   <tr><th>Provider</th><th>What for</th><th>Where</th></tr>
   <tr><td>Supabase</td><td>Database, sign-in and server functions (stores your account, training, usage data, feedback and saved coach chats)</td><td>London, United Kingdom</td></tr>
   <tr><td>Anthropic</td><td>The AI coach</td><td>United States</td></tr>
-  <tr><td>Garmin</td><td>Receives the runs you send to your Garmin calendar (only if you connect Garmin)</td><td>As described in Garmin's privacy policy</td></tr>
+  <tr><td>Garmin</td><td>Receives the runs you send to your Garmin calendar, and sends Vektor the runs you record (only if you connect Garmin)</td><td>As described in Garmin's privacy policy</td></tr>
   <tr><td>Apple</td><td>Sign in with Apple, App Store purchases, TestFlight, Apple Health (on your device)</td><td>As described in Apple's privacy policy</td></tr>
 </table>
 <p>Transfers to the United States are protected by the UK International Data Transfer Addendum to the EU Standard Contractual Clauses, or the UK–US data bridge, as applicable.</p>
