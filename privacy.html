@@ -32,7 +32,7 @@
   <tr><td><strong>Feedback</strong> you choose to send, from the app or through the coach.</td><td>To read and act on it.</td><td>Legitimate interests</td></tr>
   <tr><td><strong>Subscriptions</strong>: whether you have an active Vektor Coach subscription, from Apple.</td><td>To give subscribers unlimited coach chats.</td><td>Contract</td></tr>
 </table>
-<p>We never collect your name from your contacts, your location (see Weather below), your photos, advertising identifiers, or anything from other apps beyond Apple Health as described below.</p>
+<p>We never collect your name from your contacts, your location (see Runs tracked on your iPhone and Weather below), your photos, advertising identifiers, or anything from other apps beyond Apple Health as described below.</p>
 
 <h2>Apple Health</h2>
 <p>If you allow it, Vektor reads your runs (distance, time, heart rate), your weight, sex and date of birth from Apple Health, and saves the strength workouts you log back to Apple Health. Runs you import become part of your training history in Vektor. Your weight, sex and age stay on your iPhone and are used to suggest sensible starting weights and to work out your Training Score.</p>
@@ -46,6 +46,8 @@
 <p>If you also allow it on Garmin's page, Garmin sends Vektor the runs you record (start time, duration, distance, average heart rate, the distance covered through the run and lap times; never other activities, sleep or health data). They are stored in our database with your account so Vektor can add them to your training and judge them against your plan, and deleted when you disconnect Garmin or delete your account.</p>
 <p>The tokens and a record of which runs were sent are stored in our database (Supabase, London), readable only by our server functions, never by the app or other users. To disconnect, use Disconnect in Settings &rsaquo; Garmin, or remove Vektor in your Garmin Connect account settings; either way we tell Garmin, delete your tokens and the record of runs sent. Runs already on your Garmin calendar are yours and stay until you delete them there. Deleting your Vektor account disconnects Garmin and deletes this data too.</p>
 
+<h2>Runs tracked on your iPhone</h2>
+<p>If you track a run with your iPhone instead of a watch, Vektor uses your location during the run (also with the screen locked) to measure its distance and pace. The route stays on your iPhone and, if you let Vektor write to Apple Health, is saved there with the run. Only the run's distance, time and effort are synced to your Vektor account; the route never leaves your device.</p>
 <h2>Weather</h2>
 <p>If you choose Use the Forecast (in the Hot Today? menu on a run), Vektor asks for your location while you're using the app and sends it to Apple Weather (WeatherKit) to get the next few hours' forecast, so it can ease your run's paces on a hot day. Your location goes to Apple only: Vektor never stores it or sends it to us. Vektor keeps just that day's heat level on your iPhone. You can turn it off in the same menu or in iOS Settings.</p>
 
