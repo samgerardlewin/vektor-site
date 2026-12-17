@@ -15,7 +15,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated 16 December 2026</p>
+<p class="muted">Last updated 17 December 2026</p>
 
 <p>Vektor is a training app for strength, running and hybrid athletes, with an AI coach. This policy explains what Vektor collects, why, where it goes and what you can do about it. The short version: your training is stored so it's backed up and works on all your devices; the coach is sent what it needs to answer you; nothing is sold, and nothing is used for advertising.</p>
 
@@ -32,7 +32,7 @@
   <tr><td><strong>Feedback</strong> you choose to send, from the app or through the coach.</td><td>To read and act on it.</td><td>Legitimate interests</td></tr>
   <tr><td><strong>Subscriptions</strong>: whether you have an active Vektor Coach subscription, from Apple.</td><td>To give subscribers unlimited coach chats.</td><td>Contract</td></tr>
 </table>
-<p>We never collect your name from your contacts, your location, your photos, advertising identifiers, or anything from other apps beyond Apple Health as described below.</p>
+<p>We never collect your name from your contacts, your location (see Weather below), your photos, advertising identifiers, or anything from other apps beyond Apple Health as described below.</p>
 
 <h2>Apple Health</h2>
 <p>If you allow it, Vektor reads your runs (distance, time, heart rate), your weight, sex and date of birth from Apple Health, and saves the strength workouts you log back to Apple Health. Runs you import become part of your training history in Vektor. Your weight, sex and age stay on your iPhone and are used to suggest sensible starting weights and to work out your Training Score.</p>
@@ -46,13 +46,16 @@
 <p>If you also allow it on Garmin's page, Garmin sends Vektor the runs you record (start time, duration, distance, average heart rate, the distance covered through the run and lap times; never other activities, sleep or health data). They are stored in our database with your account so Vektor can add them to your training and judge them against your plan, and deleted when you disconnect Garmin or delete your account.</p>
 <p>The tokens and a record of which runs were sent are stored in our database (Supabase, London), readable only by our server functions, never by the app or other users. To disconnect, use Disconnect in Settings &rsaquo; Garmin, or remove Vektor in your Garmin Connect account settings; either way we tell Garmin, delete your tokens and the record of runs sent. Runs already on your Garmin calendar are yours and stay until you delete them there. Deleting your Vektor account disconnects Garmin and deletes this data too.</p>
 
+<h2>Weather</h2>
+<p>If you choose Use the Forecast (in the Hot Today? menu on a run), Vektor asks for your location while you're using the app and sends it to Apple Weather (WeatherKit) to get the next few hours' forecast, so it can ease your run's paces on a hot day. Your location goes to Apple only: Vektor never stores it or sends it to us. Vektor keeps just that day's heat level on your iPhone. You can turn it off in the same menu or in iOS Settings.</p>
+
 <h2>Who processes your data</h2>
 <table>
   <tr><th>Provider</th><th>What for</th><th>Where</th></tr>
   <tr><td>Supabase</td><td>Database, sign-in and server functions (stores your account, training, usage data, feedback and saved coach chats)</td><td>London, United Kingdom</td></tr>
   <tr><td>Anthropic</td><td>The AI coach</td><td>United States</td></tr>
   <tr><td>Garmin</td><td>Receives the runs you send to your Garmin calendar, and sends Vektor the runs you record (only if you connect Garmin)</td><td>As described in Garmin's privacy policy</td></tr>
-  <tr><td>Apple</td><td>Sign in with Apple, App Store purchases, TestFlight, Apple Health (on your device)</td><td>As described in Apple's privacy policy</td></tr>
+  <tr><td>Apple</td><td>Sign in with Apple, App Store purchases, TestFlight, Apple Health (on your device), Apple Weather (forecast for your location, if you turn it on)</td><td>As described in Apple's privacy policy</td></tr>
 </table>
 <p>Transfers to the United States are protected by the UK International Data Transfer Addendum to the EU Standard Contractual Clauses, or the UK–US data bridge, as applicable.</p>
 
